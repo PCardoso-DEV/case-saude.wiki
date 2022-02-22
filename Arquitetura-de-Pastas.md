@@ -13,10 +13,10 @@ O protótipo se encontra em uma arquitetura de pastas bem simples.
    - Todos os arquivos com as funções necessárias para este protótipo.
 
 * plugins 
-   - Todos as bibliotecas utuilziadas.
+   - Todos as bibliotecas utilizadas.
  
-* Arquivo 'Estratégias.docx'
-   - Toda a parte teórica do teste.
+* Arquivo '_**Estratégias.docx**_'
+   - **Toda a parte teórica do teste**.
 
 * Arquivo 'index.html'
    - Arquivo inicializador do protótipo.
